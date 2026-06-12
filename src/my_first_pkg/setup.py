@@ -25,6 +25,7 @@ setup(
     entry_points={
         'console_scripts': [
 		'my_publisher = my_first_pkg.publisher:main',
+		'my_subscriber = my_first_pkg.subscriber:main',
         ],
     },
 )

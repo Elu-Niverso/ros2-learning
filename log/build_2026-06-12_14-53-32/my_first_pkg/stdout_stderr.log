@@ -1,0 +1,27 @@
+running egg_info
+writing ../../build/my_first_pkg/my_first_pkg.egg-info/PKG-INFO
+writing dependency_links to ../../build/my_first_pkg/my_first_pkg.egg-info/dependency_links.txt
+writing entry points to ../../build/my_first_pkg/my_first_pkg.egg-info/entry_points.txt
+writing requirements to ../../build/my_first_pkg/my_first_pkg.egg-info/requires.txt
+writing top-level names to ../../build/my_first_pkg/my_first_pkg.egg-info/top_level.txt
+reading manifest file '../../build/my_first_pkg/my_first_pkg.egg-info/SOURCES.txt'
+writing manifest file '../../build/my_first_pkg/my_first_pkg.egg-info/SOURCES.txt'
+running build
+running build_py
+copying my_first_pkg/subscriber.py -> /home/elune/ros2_ws/build/my_first_pkg/build/lib/my_first_pkg
+copying my_first_pkg/publisher.py -> /home/elune/ros2_ws/build/my_first_pkg/build/lib/my_first_pkg
+running install
+running install_lib
+copying /home/elune/ros2_ws/build/my_first_pkg/build/lib/my_first_pkg/subscriber.py -> /home/elune/ros2_ws/install/my_first_pkg/lib/python3.10/site-packages/my_first_pkg
+copying /home/elune/ros2_ws/build/my_first_pkg/build/lib/my_first_pkg/publisher.py -> /home/elune/ros2_ws/install/my_first_pkg/lib/python3.10/site-packages/my_first_pkg
+byte-compiling /home/elune/ros2_ws/install/my_first_pkg/lib/python3.10/site-packages/my_first_pkg/subscriber.py to subscriber.cpython-310.pyc
+byte-compiling /home/elune/ros2_ws/install/my_first_pkg/lib/python3.10/site-packages/my_first_pkg/publisher.py to publisher.cpython-310.pyc
+Sorry: TabError: inconsistent use of tabs and spaces in indentation (publisher.py, line 11)
+running install_data
+running install_egg_info
+removing '/home/elune/ros2_ws/install/my_first_pkg/lib/python3.10/site-packages/my_first_pkg-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/my_first_pkg/my_first_pkg.egg-info to /home/elune/ros2_ws/install/my_first_pkg/lib/python3.10/site-packages/my_first_pkg-0.0.0-py3.10.egg-info
+running install_scripts
+Installing my_publisher script to /home/elune/ros2_ws/install/my_first_pkg/lib/my_first_pkg
+Installing my_subscriber script to /home/elune/ros2_ws/install/my_first_pkg/lib/my_first_pkg
+writing list of installed files to '/home/elune/ros2_ws/build/my_first_pkg/install.log'

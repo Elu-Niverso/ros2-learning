@@ -1,0 +1,29 @@
+[1.939s] Invoking command in '/home/elune/ros2_ws/src/my_first_pkg': PYTHONPATH=/home/elune/ros2_ws/build/my_first_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/elune/ros2_ws/install/my_first_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_first_pkg build --build-base /home/elune/ros2_ws/build/my_first_pkg/build install --record /home/elune/ros2_ws/build/my_first_pkg/install.log --single-version-externally-managed install_data
+[2.225s] running egg_info
+[2.226s] writing ../../build/my_first_pkg/my_first_pkg.egg-info/PKG-INFO
+[2.227s] writing dependency_links to ../../build/my_first_pkg/my_first_pkg.egg-info/dependency_links.txt
+[2.227s] writing entry points to ../../build/my_first_pkg/my_first_pkg.egg-info/entry_points.txt
+[2.227s] writing requirements to ../../build/my_first_pkg/my_first_pkg.egg-info/requires.txt
+[2.228s] writing top-level names to ../../build/my_first_pkg/my_first_pkg.egg-info/top_level.txt
+[2.262s] reading manifest file '../../build/my_first_pkg/my_first_pkg.egg-info/SOURCES.txt'
+[2.267s] writing manifest file '../../build/my_first_pkg/my_first_pkg.egg-info/SOURCES.txt'
+[2.267s] running build
+[2.268s] running build_py
+[2.268s] copying my_first_pkg/subscriber.py -> /home/elune/ros2_ws/build/my_first_pkg/build/lib/my_first_pkg
+[2.271s] copying my_first_pkg/publisher.py -> /home/elune/ros2_ws/build/my_first_pkg/build/lib/my_first_pkg
+[2.273s] running install
+[2.274s] running install_lib
+[2.277s] copying /home/elune/ros2_ws/build/my_first_pkg/build/lib/my_first_pkg/subscriber.py -> /home/elune/ros2_ws/install/my_first_pkg/lib/python3.10/site-packages/my_first_pkg
+[2.278s] copying /home/elune/ros2_ws/build/my_first_pkg/build/lib/my_first_pkg/publisher.py -> /home/elune/ros2_ws/install/my_first_pkg/lib/python3.10/site-packages/my_first_pkg
+[2.280s] byte-compiling /home/elune/ros2_ws/install/my_first_pkg/lib/python3.10/site-packages/my_first_pkg/subscriber.py to subscriber.cpython-310.pyc
+[2.282s] byte-compiling /home/elune/ros2_ws/install/my_first_pkg/lib/python3.10/site-packages/my_first_pkg/publisher.py to publisher.cpython-310.pyc
+[2.283s] Sorry: TabError: inconsistent use of tabs and spaces in indentation (publisher.py, line 11)
+[2.284s] running install_data
+[2.284s] running install_egg_info
+[2.287s] removing '/home/elune/ros2_ws/install/my_first_pkg/lib/python3.10/site-packages/my_first_pkg-0.0.0-py3.10.egg-info' (and everything under it)
+[2.288s] Copying ../../build/my_first_pkg/my_first_pkg.egg-info to /home/elune/ros2_ws/install/my_first_pkg/lib/python3.10/site-packages/my_first_pkg-0.0.0-py3.10.egg-info
+[2.292s] running install_scripts
+[2.321s] Installing my_publisher script to /home/elune/ros2_ws/install/my_first_pkg/lib/my_first_pkg
+[2.322s] Installing my_subscriber script to /home/elune/ros2_ws/install/my_first_pkg/lib/my_first_pkg
+[2.322s] writing list of installed files to '/home/elune/ros2_ws/build/my_first_pkg/install.log'
+[2.358s] Invoked command in '/home/elune/ros2_ws/src/my_first_pkg' returned '0': PYTHONPATH=/home/elune/ros2_ws/build/my_first_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/elune/ros2_ws/install/my_first_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_first_pkg build --build-base /home/elune/ros2_ws/build/my_first_pkg/build install --record /home/elune/ros2_ws/build/my_first_pkg/install.log --single-version-externally-managed install_data
